@@ -1,0 +1,22 @@
+[
+  {
+    "id": "admin-001",
+    "name": "Admin User",
+    "email": "admin@ealop.lk",
+    "password": "$2a$10$n8YscP1J08euJyNWfSMa8OjxtPMpxZCp0Bp73OIBfga5OnpTfFdgG",
+    "phone": "+94771234567",
+    "role": "admin",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "1e99ef0d-a45a-447a-9757-969b366094ea",
+    "name": "Test User",
+    "email": "test1767569658489@example.com",
+    "password": "$2a$10$DcP8iECA.03alXdKsmTQlOq87I6NxPDLEgC/c59jKG0ZmxJd8dcIC",
+    "phone": null,
+    "role": "user",
+    "createdAt": "2026-01-04T23:34:18.574Z",
+    "updatedAt": "2026-01-04T23:34:18.574Z"
+  }
+]
